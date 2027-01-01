@@ -17,7 +17,7 @@ try:
             data = vectorizer.transform([message])
             prediction = model.predict(data)
 
-            if prediction[0] == 1:
+            if str(prediction[0]).strip().lower() == "spam":
                 st.error("SPAM MESSAGE!")
             else:
                 st.success("NOT SPAM")
