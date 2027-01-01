@@ -1,40 +1,37 @@
 # AI Spam Message Detector
 
-## Project Description
-This project is an AI-based Spam Message Detector.
-It uses Machine Learning to identify whether a
-message is Spam or Not Spam.
+## Project Overview
+AI Spam Message Detector is a machine learning project that identifies whether a text message is Spam or Ham (Not Spam).
 
 ## Technologies Used
 - Python
-- Pandas
 - Scikit-learn
-- Tkinter
-- Machine Learning
+- Pandas
+- Streamlit
+- Naive Bayes Algorithm
+- CountVectorizer
 
 ## Features
-- Detects spam messages.
-- Identifies normal messages.
-- Shows red result for Spam.
-- Shows green result for Not Spam.
-- Clear button to reset input.
+- Enter any text message.
+- Detect spam and normal messages.
+- Display prediction results.
+- Simple and user-friendly interface.
+- Online web application.
 
-## Group Members
-
-1. Muhammad Mohsin
-   Roll No: 1055
-   Semester: 3rd 2M
-
-2. Mouazzam Raza
-   Roll No: 1285
-   Semester: 3rd 2M
+## Machine Learning Model
+The project uses the Multinomial Naive Bayes algorithm to classify messages into Spam and Ham categories.
 
 ## How to Run
-1. Install Python.
-2. Install required libraries:
-   pip install pandas scikit-learn
-3. Run the project:
-   python app.py
+1. Install the required libraries:
+   `pip install -r requirements.txt`
+2. Run the application:
+   `streamlit run streamlit_app.py`
 
-## Project Type
+## Developer
+Muhammad Mohsin
+
+Department: Artificial Intelligence
+
+## Project Status
+Completed – Online Demo Available.
 Artificial Intelligence / Machine Learning
