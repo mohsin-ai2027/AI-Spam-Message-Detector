@@ -1,0 +1,29 @@
+message,label
+"Win a free prize",spam
+"Get free cash now",spam
+"Hello how are you",ham
+"Are you coming to class",ham
+"Congratulations you won",spam
+"Please send your notes",ham
+"Claim your free gift",spam
+"Good morning",ham
+"Claim your free reward today",spam
+"Win cash by clicking here",spam
+"Congratulations you are selected",spam
+"Get a free mobile phone",spam
+"Limited time special offer",spam
+"Can we meet tomorrow",ham
+"I will call you later",ham
+"Please bring your laptop",ham
+"Your class starts at nine",ham
+"Thank you for your help",ham
+"URGENT! Claim your cash reward now",spam
+"Click here to win a free prize",spam
+"You have won a gift voucher",spam
+"Get free money instantly",spam
+"Congratulations! Claim your reward",spam
+"Can you share your class notes?",ham
+"I will meet you after class",ham
+"Please complete the assignment",ham
+"Are you coming to university?",ham
+"Thank you for sending the file",ham
