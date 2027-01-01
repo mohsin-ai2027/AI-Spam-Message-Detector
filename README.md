@@ -27,9 +27,11 @@ The project uses the Multinomial Naive Bayes algorithm to classify messages into
 2. Run the application:
    `streamlit run streamlit_app.py`
 
-## Developer
-Muhammad Mohsin
-
+## Team Members
+Muhammad Mohsin 1055
+mouazzam raza   1285
+semester 3rd 
+section 2M
 Department: Artificial Intelligence
 
 ## Project Status
